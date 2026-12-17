@@ -96,7 +96,7 @@
 
 .ace_console_error { background-color: #333357; }
 
-.terminal { background-color: #00002c; color: #ffffff; font-feature-settings: "liga" 0; position: relative; user-select: none; -ms-user-select: none; -webkit-user-select: none; }
+.terminal { background-color: #000000; color: #ffffff; font-feature-settings: "liga" 0; position: relative; user-select: none; -ms-user-select: none; -webkit-user-select: none; }
 
 .terminal.xterm-cursor-style-block.focus:not(.xterm-cursor-blink-on) .terminal-cursor { background-color: #CCC; color: #1e1e1e; }
 
@@ -106,9 +106,9 @@
 
 .terminal .xterm-selection div { position: absolute; background-color: #CCC; }
 
-.terminal .xterm-viewport { background-color: #00002c; overflow-y: scroll; }
+.terminal .xterm-viewport { background-color: 	#000000; overflow-y: scroll; }
 
-.xtermInvertColor { color: #00002c; }
+.xtermInvertColor { color: #000000; }
 
 .xtermInvertBgColor { background-color: #ffffff; }
 
@@ -1507,8 +1507,9 @@
 }
 
 /* Comments */
-.ace_comment {
-    color: #1D14BA85 !important;
+.ace_comment,
+.ace_punctuation.ace_definition.ace_comment {
+    color: #94A9EB !important;
 }
 
 /* Strings */
