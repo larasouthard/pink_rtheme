@@ -1,18 +1,22 @@
-/* rs-theme-name: Pink Theme */
+/* rs-theme-name: Pink Theme - Readable */
 /* rs-theme-is-dark: TRUE */
 /* THIS THEME WAS BUILT FROM JELLYFISH THEME BY lars */
 /* Converted and modified for rstudiothemes in 2026. */
-.ace_gutter { background: #00002C; color: #808096; }
+.ace_gutter { background: #000000; color: #808096; }
 
 .ace_print-margin { width: 1px; background: #e8e8e8; }
 
-.ace_editor, .ace_editor_theme .profvis-flamegraph, .ace_editor_theme { background-color: #00002C; color: #FFFFFF; }
+.ace_editor { background-color: #000000; color: #FFFFFF; }
+
+.ace_editor_theme .profvis-flamegraph { background-color: #000000; color: #FFFFFF; }
+
+.ace_editor_theme { background-color: #000000; color: #FFFFFF; }
 
 .ace_cursor { color: #00F7FF; }
 
 .ace_marker-layer .ace_selection { background: rgba(255, 0, 136, 0.36); }
 
-.ace_selection.ace_start { box-shadow: 0 0 3px 0px #00002C; border-radius: 2px; }
+.ace_selection.ace_start { box-shadow: 0 0 3px 0px #000000; border-radius: 2px; }
 
 .ace_marker-layer .ace_step { background: #c6dbae; }
 
@@ -28,23 +32,23 @@
 
 .ace_invisible { color: rgba(255, 0, 136, 0.36); }
 
-.ace_keyword { color: #FF0062; }
+.ace_keyword { color: #EB12AE; }
 
-.ace_keyword.ace_operator { color: #FF0062; }
+.ace_keyword.ace_operator { color: #F08A68; }
 
 .ace_keyword.ace_other.ace_unit { color: #FF7E34; }
 
-.ace_constant.ace_language { color: #FF7E34; }
+.ace_constant.ace_language { color: #40C9A2; }
 
-.ace_constant.ace_numeric { color: #FF7E34; }
+.ace_constant.ace_numeric { color: #40C9A2; }
 
-.ace_constant.ace_character { color: #FF7E34; }
+.ace_constant.ace_character { color: #40C9A2; }
 
 .ace_constant.ace_character.ace_escape { color: #89DDFF; }
 
-.ace_support.ace_function { color: #00FFFF; }
+.ace_support.ace_function { color: #EB12AE; }
 
-.ace_support.ace_constant { color: #FF7E34; }
+.ace_support.ace_constant { color: #40C9A2; }
 
 .ace_support.ace_class { color: #FFCB6B; }
 
@@ -56,11 +60,11 @@
 
 .ace_invalid.ace_illegal { color: #FF5370; }
 
-.ace_string { color: #EEFF00; }
+.ace_string { color: #F08A68; }
 
 .ace_string.ace_regexp { color: #89DDFF; }
 
-.ace_comment { font-style: italic; color: #838383; }
+.ace_comment { font-style: italic; color: #82B1FF; }
 
 .ace_variable { color: #EEFFFF; }
 
@@ -80,7 +84,7 @@
 
 .ace_markup.ace_heading { color: #C3E88D; }
 
-.nocolor.ace_editor .ace_line span { color: #ff0062 !important; }
+.nocolor.ace_editor .ace_line span { color: #FFFFFF !important; }
 
 .ace_bracket { margin: 0 !important; border: 0 !important; background-color: rgba(128, 128, 128, 0.5); }
 
@@ -106,7 +110,7 @@
 
 .terminal .xterm-selection div { position: absolute; background-color: #CCC; }
 
-.terminal .xterm-viewport { background-color: 	#000000; overflow-y: scroll; }
+.terminal .xterm-viewport { background-color: #000000; overflow-y: scroll; }
 
 .xtermInvertColor { color: #000000; }
 
@@ -1198,19 +1202,19 @@
 
 .ace_print-margin { background: #FF00885D; }
 
-.ace_comment { color: #838383; font-style: italic; }
+.ace_comment { color: #82B1FF; font-style: italic; }
 
-.ace_constant { color: #FF7E34; }
+.ace_constant { color: #40C9A2; }
 
-.ace_constant.ace_character { color: #FF7E34; }
+.ace_constant.ace_character { color: #40C9A2; }
 
 .ace_constant.ace_character.ace_escape { color: #89DDFF; }
 
 .ace_constant.ace_escape { color: #FF7E34; }
 
-.ace_constant.ace_language { color: #FF7E34; }
+.ace_constant.ace_language { color: #40C9A2; }
 
-.ace_constant.ace_numeric { color: #FF7E34; }
+.ace_constant.ace_numeric { color: #40C9A2; }
 
 .ace_constant.ace_other { color: #FF0077; }
 
@@ -1240,9 +1244,9 @@
 
 .ace_invalid.ace_illegal { color: #FF5370; }
 
-.ace_keyword { color: #FF0062; }
+.ace_keyword { color: #EB12AE; }
 
-.ace_keyword.ace_control { color: #FFFFFF; }
+.ace_keyword.ace_control { color: #EB12AE; }
 
 .ace_keyword.ace_other { color: #FF7E34; }
 
@@ -1308,7 +1312,7 @@
 
 .ace_punctuation.ace_definition { color: #FFFFFF; }
 
-.ace_punctuation.ace_definition.ace_comment { color: #838383; font-style: italic; }
+.ace_punctuation.ace_definition.ace_comment { color: #82B1FF; font-style: italic; }
 
 .ace_punctuation.ace_definition.ace_tag { color: #FFFFFF; }
 
@@ -1322,7 +1326,7 @@
 
 .ace_storage.ace_type { color: #FF0062; }
 
-.ace_string { color: #EEFF00; }
+.ace_string { color: #F08A68; }
 
 .ace_string.ace_other { color: #F07178; }
 
@@ -1334,9 +1338,9 @@
 
 .ace_support.ace_class { color: #FFCB6B; }
 
-.ace_support.ace_constant { color: #FF7E34; }
+.ace_support.ace_constant { color: #40C9A2; }
 
-.ace_support.ace_function { color: #00FFFF; }
+.ace_support.ace_function { color: #EB12AE; }
 
 .ace_support.ace_other { color: #F07178; }
 
@@ -1362,252 +1366,146 @@
 
 .ace_variable.ace_parameter { color: #FF7E34; }
 
-.ace_xml-pe { color: #838383; font-style: italic; }
+.ace_xml-pe { color: #82B1FF; font-style: italic; }
 
-/* ---- RStudio Theme ---- */
-/* Main window borders and ribbons (Environment > Function, etc.) */
-.rstudio-themes-flat .rstudio-themes-default, .rstudio-themes-flat .rstudio-themes-dark-grey { background: #1a1a41; color: #FFFFFF; }
 
-.rstudio-themes-flat .rstudio-themes-default .rstudio-themes-background, .rstudio-themes-flat .rstudio-themes-dark-grey .rstudio-themes-background { background: #1a1a41; }
-
-.rstudio-themes-flat .rstudio-themes-default [role="banner"] + [role="navigation"] > table > tbody > tr > td, .rstudio-themes-flat .rstudio-themes-default header + [role="navigation"] > table > tbody > tr > td, .rstudio-themes-flat .rstudio-themes-dark-grey [role="banner"] + [role="navigation"] > table > tbody > tr > td, .rstudio-themes-flat .rstudio-themes-dark-grey header + [role="navigation"] > table > tbody > tr > td { background: #1a1a41; border-color: #4d4d6b; }
-
-.rstudio-themes-flat .rstudio-themes-default .rstudio-themes-border, .rstudio-themes-flat .rstudio-themes-dark-grey .rstudio-themes-border { border-color: #4d4d6b; }
-
-.rstudio-themes-flat .rstudio-themes-default .dataGridHeader, .rstudio-themes-flat .rstudio-themes-default tr[__gwt_header_row] > :-webkit-any(td, th), .rstudio-themes-flat .rstudio-themes-default .dataTables_info, .rstudio-themes-flat .rstudio-themes-dark-grey .dataGridHeader, .rstudio-themes-flat .rstudio-themes-dark-grey tr[__gwt_header_row] > :-webkit-any(td, th), .rstudio-themes-flat .rstudio-themes-dark-grey .dataTables_info { background-color: #1a1a41; border-color: #4d4d6b; border-width: 1px; }
-
-.rstudio-themes-flat .rstudio-themes-default .GNTYACMBKYC, .rstudio-themes-flat .rstudio-themes-dark-grey .GNTYACMBKYC { background-color: #000530; }
-
-/* Toolbar and search */
-.rstudio-themes-dark-grey .rstheme_center, .rstudio-themes-default .rstheme_center { background-color: #00002C; }
-
-.rstudio-themes-dark-grey .search, .rstudio-themes-default .search { background-color: #00002C; }
-
-.rstudio-themes-dark-grey .gwt-SplitLayoutPanel-HDragger, .rstudio-themes-dark-grey .gwt-SplitLayoutPanel-VDragger, .rstudio-themes-default .gwt-SplitLayoutPanel-HDragger, .rstudio-themes-default .gwt-SplitLayoutPanel-VDragger { background: #000530 !important; }
-
-.rstudio-themes-dark-grey .rstheme_toolbarWrapper, .rstudio-themes-default .rstheme_toolbarWrapper { background: #1a1a41; color: #FFFFFF; }
-
-.rstudio-themes-dark-grey .rstheme_toolbarWrapper button, .rstudio-themes-dark-grey .rstheme_toolbarWrapper a, .rstudio-themes-dark-grey .rstheme_toolbarWrapper div, .rstudio-themes-default .rstheme_toolbarWrapper button, .rstudio-themes-default .rstheme_toolbarWrapper a, .rstudio-themes-default .rstheme_toolbarWrapper div { color: #FFFFFF; }
-
-/* Editor Group & Tabs */
-.rstudio-themes-dark-grey .gwt-TabLayoutPanelTabs, .rstudio-themes-dark-grey .GNTYACMBNS, .rstudio-themes-dark-grey .rstheme_multiPodUtilityTabArea, .rstudio-themes-default .gwt-TabLayoutPanelTabs, .rstudio-themes-default .GNTYACMBNS, .rstudio-themes-default .rstheme_multiPodUtilityTabArea { background: #000530; }
-
-.rstudio-themes-dark-grey .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter, .rstudio-themes-dark-grey .rstheme_minimizedWindowObject table.rstheme_tabLayoutCenter, .rstudio-themes-default .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter, .rstudio-themes-default .rstheme_minimizedWindowObject table.rstheme_tabLayoutCenter { background: #1a1a41; }
-
-.rstudio-themes-dark-grey .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter .gwt-Label, .rstudio-themes-dark-grey .rstheme_minimizedWindowObject table.rstheme_tabLayoutCenter .gwt-Label, .rstudio-themes-default .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter .gwt-Label, .rstudio-themes-default .rstheme_minimizedWindowObject table.rstheme_tabLayoutCenter .gwt-Label { color: #FFFFFF; }
-
-.rstudio-themes-dark-grey .gwt-TabLayoutPanelTabs .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter, .rstudio-themes-default .gwt-TabLayoutPanelTabs .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter { background: #003156; }
-
-.rstudio-themes-dark-grey .gwt-TabLayoutPanelTabs .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter .gwt-Label, .rstudio-themes-default .gwt-TabLayoutPanelTabs .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter .gwt-Label { color: #00F7FF; font-style: italic; }
-
-.rstudio-themes-dark-grey .gwt-TabLayoutPanelTab:hover .rstheme_tabLayoutCenter, .rstudio-themes-default .gwt-TabLayoutPanelTab:hover .rstheme_tabLayoutCenter { background: #003156; }
-
-#rstudio_workbench_panel_find_in_files td[colspan="2"] { color: #00F7FF; }
-
-.rstudio-themes-dark-grey .rstheme_secondaryToolbar, .rstudio-themes-dark-grey .dataGridHeader, .rstudio-themes-default .rstheme_secondaryToolbar, .rstudio-themes-default .dataGridHeader { background: #1a1a41; color: #FFFFFF; }
-
-/* Menu background */
-.rstudio-themes-dark-grey .popupMiddleCenter, .rstudio-themes-dark-grey .menuPopupMiddleCenter, .rstudio-themes-dark-grey .suggestPopupMiddleCenter, .rstudio-themes-default .popupMiddleCenter, .rstudio-themes-default .menuPopupMiddleCenter, .rstudio-themes-default .suggestPopupMiddleCenter, .rstudio-themes-flat .popupMiddleCenter, .rstudio-themes-flat .menuPopupMiddleCenter, .rstudio-themes-flat .suggestPopupMiddleCenter { background: #000530; color: #FFFFFF; }
-
-.rstudio-themes-dark-grey .popupMiddleCenter .item.item-selected, .rstudio-themes-dark-grey .menuPopupMiddleCenter .item.item-selected, .rstudio-themes-dark-grey .suggestPopupMiddleCenter .item.item-selected, .rstudio-themes-default .popupMiddleCenter .item.item-selected, .rstudio-themes-default .menuPopupMiddleCenter .item.item-selected, .rstudio-themes-default .suggestPopupMiddleCenter .item.item-selected, .rstudio-themes-flat .popupMiddleCenter .item.item-selected, .rstudio-themes-flat .menuPopupMiddleCenter .item.item-selected, .rstudio-themes-flat .suggestPopupMiddleCenter .item.item-selected { color: #00F7FF; background: #003156; }
-
-.rstudio-themes-dark-grey .themedPopupPanel, .rstudio-themes-default .themedPopupPanel, .rstudio-themes-flat .themedPopupPanel { border: solid 1px #003156; }
-
-.rstudio-themes-dark-grey .themedPopupPanel ~ div.popupContent div:nth-child(1), .rstudio-themes-default .themedPopupPanel ~ div.popupContent div:nth-child(1), .rstudio-themes-flat .themedPopupPanel ~ div.popupContent div:nth-child(1) { border: solid 1px #003156; }
-
-.rstudio-themes-dark-grey .popupContent, .rstudio-themes-default .popupContent, .rstudio-themes-flat .popupContent { background: #000530; color: #FFFFFF; border-color: #003156; }
-
-.rstudio-themes-dark-grey .popupContent:not(.popupMiddleCenterInner) div div:nth-child(2), .rstudio-themes-default .popupContent:not(.popupMiddleCenterInner) div div:nth-child(2), .rstudio-themes-flat .popupContent:not(.popupMiddleCenterInner) div div:nth-child(2) { background-color: unset; border: none; }
-
-.rstudio-themes-dark-grey .popupContent + .rstudio-themes-scrollbars, .rstudio-themes-default .popupContent + .rstudio-themes-scrollbars, .rstudio-themes-flat .popupContent + .rstudio-themes-scrollbars { border-color: #003156; }
-
-.rstudio-themes-dark-grey .gwt-PopupPanel .popupContent, .rstudio-themes-default .gwt-PopupPanel .popupContent, .rstudio-themes-flat .gwt-PopupPanel .popupContent { background: #000530; padding: 2px; }
-
-.rstudio-themes-dark-grey .gwt-PopupPanel .popupContent table, .rstudio-themes-default .gwt-PopupPanel .popupContent table, .rstudio-themes-flat .gwt-PopupPanel .popupContent table { background: #FFFFFF; border: 0; }
-
-.rstudio-themes-dark-grey .gwt-PopupPanel .popupContent table .gwt-Label, .rstudio-themes-default .gwt-PopupPanel .popupContent table .gwt-Label, .rstudio-themes-flat .gwt-PopupPanel .popupContent table .gwt-Label { color: #000530; }
-
-.rstudio-themes-dark-grey .gwt-MenuItem, .rstudio-themes-default .gwt-MenuItem, .rstudio-themes-flat .gwt-MenuItem { color: #FFFFFF !important; }
-
-.rstudio-themes-dark-grey .gwt-MenuItem.gwt-MenuItem-selected, .rstudio-themes-dark-grey .gwt-MenuItem.gwt-MenuItem-selected > table, .rstudio-themes-default .gwt-MenuItem.gwt-MenuItem-selected, .rstudio-themes-default .gwt-MenuItem.gwt-MenuItem-selected > table, .rstudio-themes-flat .gwt-MenuItem.gwt-MenuItem-selected, .rstudio-themes-flat .gwt-MenuItem.gwt-MenuItem-selected > table { background: #003156; color: #00F7FF; }
-
-/* hacky toolbars section */
-.rstudio-themes-dark-grey, .rstudio-themes-default { /* Data Frame Preview */ }
-
-.rstudio-themes-dark-grey .dataTables_wrapper thead th, .rstudio-themes-default .dataTables_wrapper thead th { background-color: #003156 !important; color: #00F7FF !important; }
-
-.rstudio-themes-dark-grey .dataTables_scrollBody table tbody td:first-child, .rstudio-themes-default .dataTables_scrollBody table tbody td:first-child { background: #1a1a41 !important; color: #FFFFFF !important; }
-
-.rstudio-themes-dark-grey .dataTables_info, .rstudio-themes-default .dataTables_info { background: #000530 !important; color: #00F7FF !important; }
-
-/* job progress bar */
-.rstheme_toolbarWrapper [role="progressbar"] > div, .windowframe [role="progressbar"] > div { background-color: #ff0088; }
-
-.rstudio-themes-dark-grey input[type="checkbox" i] { background-color: #80fbff; }
-
-/* scrollbars */
-.rstudio-themes-flat .gwt-TabLayoutPanelContentContainer, .rstudio-themes-dark-grey .gwt-TabLayoutPanelContentContainer, .rstudio-themes-default .gwt-TabLayoutPanelContentContainer { scrollbar-width: auto; scrollbar-color: #003156 #000530; }
-
-.editor_dark .ace_editor_theme .GOC5OMXBBJ, .editor_dark .GOC5OMXBP3C { color: #FFFFFF; }
-
-.rstudio-themes-flat .breadcrumb table .rstudio-HyperlinkLabel, .rstudio-themes-dark-grey .breadcrumb table .rstudio-HyperlinkLabel, .rstudio-themes-default .breadcrumb table .rstudio-HyperlinkLabel { color: #FFFFFF !important; }
-
-/* ==============================
-   CUSTOM INTERFACE COLORS
-   ============================== */
-
-/* Main toolbars and pane headers */
-.rstudio-themes-flat .rstheme_toolbarWrapper,
-.rstudio-themes-flat .rstheme_secondaryToolbar,
-.rstudio-themes-flat .rstudio-themes-background,
-.rstudio-themes-flat .rstheme_multiPodUtilityTabArea,
-.rstudio-themes-flat .gwt-TabLayoutPanelTabs {
-    background: #B8147C85 !important;
+/* ---- Readable editor palette ---- */
+.ace_editor .ace_text-layer,
+.ace_editor .ace_line {
+    color: #FFFFFF !important;
 }
-
-/* Inactive tabs */
-.rstudio-themes-flat .gwt-TabLayoutPanelTab
-.rstheme_tabLayoutCenter {
-    background: #B8147C85 !important;
+.ace_editor .ace_identifier,
+.ace_editor .ace_variable,
+.ace_editor .ace_variable.ace_parameter,
+.ace_editor .ace_text,
+.ace_editor .ace_meta.ace_function-call {
+    color: #FFFFFF !important;
 }
-
-/* Active tab - slightly lighter pink */
-.rstudio-themes-flat .gwt-TabLayoutPanelTab-selected
-.rstheme_tabLayoutCenter {
-    background: #F5D6E9 !important;
-}
-
-/* Data viewer headers */
-.rstudio-themes-flat .dataGridHeader {
-    background: #B8147C85 !important;
-}
-
-
-/* ==============================
-   SYNTAX HIGHLIGHTING
-   ============================== */
-
-/* Keywords and recognized functions */
-.ace_keyword,
-.ace_support.ace_function,
-.ace_constant.ace_library {
+.ace_editor .ace_keyword,
+.ace_editor .ace_keyword.ace_control,
+.ace_editor .ace_support.ace_function,
+.ace_editor .ace_constant.ace_library,
+.ace_editor .ace_entity.ace_name.ace_function,
+.ace_editor .ace_variable.ace_function {
     color: #EB12AE !important;
 }
-
-/* Parentheses and brackets */
-.ace_paren,
-.ace_paren_color_0,
-.ace_paren_color_1,
-.ace_paren_color_2,
-.ace_paren_color_3,
-.ace_paren_color_4,
-.ace_paren_color_5,
-.ace_paren_color_6 {
-    color: #B8147C85 !important;
-}
-
-/* Comments */
-.ace_comment,
-.ace_punctuation.ace_definition.ace_comment {
-    color: #94A9EB !important;
-}
-
-/* Strings */
-.ace_string {
+.ace_editor .ace_keyword.ace_operator,
+.ace_editor .ace_paren {
     color: #F08A68 !important;
 }
 
-/* Numbers and constants */
-.ace_constant,
-.ace_constant.ace_numeric,
-.ace_constant.ace_language {
-    color: #0A6654EE !important;
+/* Rainbow parentheses */
+.ace_editor .ace_paren_color_0 { color: #F08A68 !important; }
+.ace_editor .ace_paren_color_1 { color: #F472D0 !important; }
+.ace_editor .ace_paren_color_2 { color: #82B1FF !important; }
+.ace_editor .ace_paren_color_3 { color: #40C9A2 !important; }
+.ace_editor .ace_paren_color_4 { color: #F5D76E !important; }
+.ace_editor .ace_paren_color_5 { color: #C792EA !important; }
+.ace_editor .ace_paren_color_6 { color: #89DDFF !important; }
+.ace_editor .ace_constant,
+.ace_editor .ace_constant.ace_numeric,
+.ace_editor .ace_constant.ace_language {
+    color: #40C9A2 !important;
+}
+.ace_editor .ace_string { color: #F08A68 !important; }
+.ace_editor .ace_comment,
+.ace_editor .ace_punctuation.ace_definition.ace_comment {
+    color: #82B1FF !important;
+    font-style: italic;
+}
+.ace_editor .ace_cursor { color: #EB12AE; }
+.ace_editor .ace_marker-layer .ace_selection { background: #65204D; }
+.ace_editor .ace_marker-layer .ace_active-line { background: #181818; }
+.ace_editor .ace_gutter-active-line { background-color: #252525; }
+.ace_editor .ace_marker-layer .ace_bracket {
+    border: 1px solid #F08A68 !important;
+    background: rgba(240, 138, 104, 0.15) !important;
+}
+.ace_print-margin { background: #65204D; }
+
+/* ---- Workbench only: do not style Global Options or other dialogs ---- */
+.gwt-SplitLayoutPanel-Workbench,
+.windowframe {
+    background-color: #000000 !important;
+}
+.gwt-SplitLayoutPanel-Workbench .gwt-TabLayoutPanelContent,
+.gwt-SplitLayoutPanel-Workbench .gwt-TabLayoutPanelContentContainer,
+.windowframe .gwt-TabLayoutPanelContent,
+.windowframe .gwt-TabLayoutPanelContentContainer,
+.rstudio_source_panel .gwt-TabLayoutPanelContent,
+.rstudio_source_panel .gwt-TabLayoutPanelContentContainer {
+    background-color: #000000 !important;
+    color: #FFFFFF;
 }
 
-/* Operators, including pipes and assignment */
-.ace_keyword.ace_operator {
-    color: #F08A68 !important;
-}
-
-/* ==============================
-   BLACK BACKGROUNDS
-   ============================== */
-
-.ace_editor,
-.ace_editor_theme,
-.rstudio-themes-flat.ace_editor_theme,
-.rstudio-themes-dark .ace_editor_theme,
-.rstudio-themes-dark-grey .ace_editor_theme {
-    background: #000000 !important;
+.gwt-SplitLayoutPanel-Workbench .rstheme_toolbarWrapper,
+.gwt-SplitLayoutPanel-Workbench .rstheme_secondaryToolbar,
+.gwt-SplitLayoutPanel-Workbench .rstudio-themes-background,
+.gwt-SplitLayoutPanel-Workbench .rstheme_multiPodUtilityTabArea,
+.gwt-SplitLayoutPanel-Workbench .gwt-TabLayoutPanelTabs,
+.gwt-SplitLayoutPanel-Workbench .dataGridHeader,
+.windowframe .rstheme_toolbarWrapper,
+.windowframe .rstheme_secondaryToolbar,
+.windowframe .rstudio-themes-background,
+.windowframe .rstheme_multiPodUtilityTabArea,
+.windowframe .gwt-TabLayoutPanelTabs,
+.windowframe .dataGridHeader,
+.rstudio_source_panel .rstheme_toolbarWrapper,
+.rstudio_source_panel .rstheme_secondaryToolbar,
+.rstudio_source_panel .rstudio-themes-background,
+.rstudio_source_panel .rstheme_multiPodUtilityTabArea,
+.rstudio_source_panel .gwt-TabLayoutPanelTabs,
+.rstudio_source_panel .dataGridHeader {
+    background: #77335F !important;
     color: #FFFFFF !important;
 }
 
-.ace_scroller,
-.ace_gutter {
-    background: #000000 !important;
+.gwt-SplitLayoutPanel-Workbench .rstheme_toolbarWrapper .gwt-Label,
+.gwt-SplitLayoutPanel-Workbench .rstheme_secondaryToolbar .gwt-Label,
+.windowframe .rstheme_toolbarWrapper .gwt-Label,
+.windowframe .rstheme_secondaryToolbar .gwt-Label,
+.rstudio_source_panel .rstheme_toolbarWrapper .gwt-Label,
+.rstudio_source_panel .rstheme_secondaryToolbar .gwt-Label {
+    color: #FFFFFF !important;
 }
 
-/* Environment, Files and other pane backgrounds */
-.rstudio-themes-flat .gwt-TabLayoutPanelContent,
-.rstudio-themes-flat .windowframe,
-.rstudio-themes-dark .gwt-TabLayoutPanelContent {
-    background-color: #000000 !important;
-}
-
-
-/* ==============================
-   TAB COLORS
-   ============================== */
-
-/* Inactive tabs */
-.rstudio-themes-flat .gwt-TabLayoutPanelTab:not(.gwt-TabLayoutPanelTab-selected) .rstheme_tabLayoutCenter {
+.gwt-SplitLayoutPanel-Workbench .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter,
+.windowframe .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter,
+.rstudio_source_panel .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter {
     background: #9C2376 !important;
     color: #FFFFFF !important;
 }
 
-/* Active tab background */
-.rstudio-themes-flat .gwt-TabLayoutPanelTab.gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter {
-    background: #F5D6E9 !important;
-    color: #000000 !important;
-}
-
-/* Active tab text */
-.rstudio-themes-flat .gwt-TabLayoutPanelTab-selected .gwt-Label,
-.rstudio-themes-flat .gwt-TabLayoutPanelTab-selected .rstheme_tabLayoutCenter * {
-    color: #000000 !important;
-    font-style: normal !important;
-    font-weight: bold !important;
-}
-
-/* Inactive tab text */
-.rstudio-themes-flat .gwt-TabLayoutPanelTab:not(.gwt-TabLayoutPanelTab-selected) .gwt-Label {
+.gwt-SplitLayoutPanel-Workbench .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter .gwt-Label,
+.windowframe .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter .gwt-Label,
+.rstudio_source_panel .gwt-TabLayoutPanelTabs table.rstheme_tabLayoutCenter .gwt-Label {
     color: #FFFFFF !important;
+    font-style: normal;
 }
 
-
-/* Selected code */
-.ace_marker-layer .ace_selection {
-    background: #65204D !important;
+.gwt-SplitLayoutPanel-Workbench .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter,
+.windowframe .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter,
+.rstudio_source_panel .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter {
+    background: #F5D6E9 !important;
+    color: #161016 !important;
 }
 
-/* Current line */
-.ace_marker-layer .ace_active-line {
-    background: #181818 !important;
+.gwt-SplitLayoutPanel-Workbench .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter .gwt-Label,
+.windowframe .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter .gwt-Label,
+.rstudio_source_panel .gwt-TabLayoutPanelTab-selected table.rstheme_tabLayoutCenter .gwt-Label {
+    color: #161016 !important;
+    font-style: normal !important;
+    font-weight: bold;
 }
 
-/* Current line number */
-.ace_gutter-active-line {
-    background: #252525 !important;
+/* Main toolbar outside the pane grid */
+.rstudio-themes-dark [role="application"] > div > .rstheme_toolbarWrapper,
+.rstudio-themes-dark-grey [role="application"] > div > .rstheme_toolbarWrapper {
+    background: #77335F !important;
+    color: #FFFFFF;
 }
 
-/* Matching parentheses */
-.ace_marker-layer .ace_bracket {
-    border: 1px solid #F08A68 !important;
-    background: #F08A6825 !important;
-}
-
-/* Cursor */
-.ace_cursor {
-    color: #EB12AE !important;
-    border-color: #EB12AE !important;
-}
+/* Terminal default background (ANSI colors remain unchanged). */
+.terminal { background-color: #000000; color: #FFFFFF; }
+.terminal .xterm-viewport { background-color: #000000; }
+.xtermInvertColor { color: #000000; }
